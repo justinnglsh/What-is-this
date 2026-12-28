@@ -1,0 +1,59 @@
+<globals>
+    <consts>
+        <color name="col_bg" value="0x071522"/>
+        <color name="col_panel" value="0x0c2030"/>
+        <color name="col_panel_dark" value="0x0a1d2b"/>
+        <color name="col_line" value="0x1b3a4e"/>
+        <color name="col_cyan" value="0x35b8e8"/>
+        <color name="col_cyan_bright" value="0x7fe0ff"/>
+        <color name="col_text" value="0xedf5f9"/>
+        <color name="col_muted" value="0x8298a8"/>
+        <color name="col_green" value="0x4bd6a0"/>
+        <color name="col_led_off" value="0x1e3748"/>
+        <color name="col_led_off_bdr" value="0x2c4c63"/>
+        <color name="col_cap_off" value="0x0c1e2b"/>
+        <color name="col_cap_on" value="0x112d40"/>
+    </consts>
+
+    <styles>
+        <!-- Machined-bezel marine pushbutton (no outer shadow, cyan ON state) -->
+        <style name="sw_btn"
+               bg_color="#col_cap_off"
+               border_color="#col_line"
+               border_width="2"
+               radius="14"
+               pad_all="0"
+               shadow_width="0"/>
+        <style name="sw_btn_checked"
+               bg_color="#col_cap_on"
+               border_color="#col_cyan"
+               border_width="2"
+               shadow_width="0"/>
+
+        <!-- Top LED bar: dark recessed lens when off, crisp cyan when on -->
+        <style name="led_bar_off"
+               width="40"
+               height="6"
+               radius="3"
+               bg_color="#col_led_off"
+               border_color="#col_led_off_bdr"
+               border_width="1"
+               shadow_width="0"/>
+        <style name="led_bar_on"
+               width="40"
+               height="6"
+               radius="3"
+               bg_color="#col_cyan"
+               border_color="#col_cyan_bright"
+               border_width="1"
+               shadow_width="0"/>
+
+        <!-- Card container -->
+        <style name="card_panel"
+               bg_color="#col_panel"
+               border_color="#col_line"
+               border_width="1"
+               radius="12"
+               pad_all="0"/>
+    </styles>
+</globals>

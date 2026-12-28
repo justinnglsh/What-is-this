@@ -1,0 +1,5 @@
+<project name="seaworthy_hmi" description="Seaworthy Systems Group Marine HMI">
+    <targets>
+        <target name="waveshare_7b" width="1024" height="600" color_depth="16"/>
+    </targets>
+</project>
