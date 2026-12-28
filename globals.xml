@@ -9,6 +9,8 @@
         <color name="col_text" value="0xedf5f9"/>
         <color name="col_muted" value="0x8298a8"/>
         <color name="col_green" value="0x4bd6a0"/>
+        <color name="col_green_bdr" value="0x28634f"/>
+        <color name="col_arc_bg" value="0x203e50"/>
         <color name="col_led_off" value="0x1e3748"/>
         <color name="col_led_off_bdr" value="0x2c4c63"/>
         <color name="col_cap_off" value="0x0c1e2b"/>
@@ -16,7 +18,7 @@
     </consts>
 
     <styles>
-        <!-- Machined-bezel marine pushbutton (no outer shadow, cyan ON state) -->
+        <!-- Machined-bezel marine pushbutton: zero outer shadow, cyan ON state -->
         <style name="sw_btn"
                bg_color="#col_cap_off"
                border_color="#col_line"
@@ -30,7 +32,7 @@
                border_width="2"
                shadow_width="0"/>
 
-        <!-- Top LED bar: dark recessed lens when off, crisp cyan when on -->
+        <!-- Top LED indicator bar: permanently visible recessed lens -->
         <style name="led_bar_off"
                width="40"
                height="6"
@@ -38,6 +40,7 @@
                bg_color="#col_led_off"
                border_color="#col_led_off_bdr"
                border_width="1"
+               pad_all="0"
                shadow_width="0"/>
         <style name="led_bar_on"
                width="40"
@@ -46,14 +49,36 @@
                bg_color="#col_cyan"
                border_color="#col_cyan_bright"
                border_width="1"
+               pad_all="0"
                shadow_width="0"/>
 
-        <!-- Card container -->
+        <!-- Panel & Card containers -->
         <style name="card_panel"
                bg_color="#col_panel"
                border_color="#col_line"
                border_width="1"
                radius="12"
                pad_all="0"/>
+        <style name="metric_card"
+               bg_color="#col_panel_dark"
+               border_color="#col_line"
+               border_width="1"
+               radius="10"
+               pad_all="0"/>
+
+        <!-- Bottom nav buttons -->
+        <style name="nav_btn_active"
+               bg_color="#col_panel"
+               border_color="#col_cyan"
+               border_width="1"
+               radius="8"
+               pad_all="0"
+               shadow_width="0"/>
+        <style name="nav_btn_idle"
+               bg_opa="0"
+               border_width="0"
+               radius="8"
+               pad_all="0"
+               shadow_width="0"/>
     </styles>
 </globals>

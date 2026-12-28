@@ -1,0 +1,107 @@
+<screen permanent="true">
+    <view style_bg_color="#col_bg" style_pad_all="0">
+        <!-- Top Status Bar -->
+        <lv_obj x="20" y="12" width="984" height="48"
+                style_bg_opa="0" style_border_width="0" style_pad_all="0">
+            <lv_label x="0" y="14" text="SYSTEMS &amp; SWITCHES  |  12 CHANNEL PDM" style_text_color="#col_text"/>
+            <lv_obj x="904" y="6" width="80" height="32"
+                    style_bg_opa="0" style_border_width="1"
+                    style_border_color="#col_line" style_radius="6" style_pad_all="0">
+                <lv_label align="center" text="13.8 V" style_text_color="#col_green"/>
+            </lv_obj>
+            <lv_obj x="0" y="47" width="984" height="1"
+                    style_bg_color="#col_line" style_border_width="0"/>
+        </lv_obj>
+
+        <!-- Row 1 (y=88, 152x204, 14px gap, exact 21px left/right margins) -->
+        <lv_button name="sw_1" x="21" y="88" width="152" height="204" checkable="true" checked="true">
+            <style name="sw_btn"/>
+            <style name="sw_btn_checked" selector="checked"/>
+            <lv_obj x="56" y="22"><style name="led_bar_on"/></lv_obj>
+            <lv_label x="0" y="128" width="152" text="Navigation\nLights" style_text_align="center" style_text_color="#col_text"/>
+        </lv_button>
+        <lv_button name="sw_2" x="187" y="88" width="152" height="204" checkable="true">
+            <style name="sw_btn"/>
+            <style name="sw_btn_checked" selector="checked"/>
+            <lv_obj x="56" y="22"><style name="led_bar_off"/></lv_obj>
+            <lv_label x="0" y="128" width="152" text="Anchor\nLight" style_text_align="center" style_text_color="#col_muted"/>
+        </lv_button>
+        <lv_button name="sw_3" x="353" y="88" width="152" height="204" checkable="true" checked="true">
+            <style name="sw_btn"/>
+            <style name="sw_btn_checked" selector="checked"/>
+            <lv_obj x="56" y="22"><style name="led_bar_on"/></lv_obj>
+            <lv_label x="0" y="128" width="152" text="Deck\nLights" style_text_align="center" style_text_color="#col_text"/>
+        </lv_button>
+        <lv_button name="sw_4" x="519" y="88" width="152" height="204" checkable="true">
+            <style name="sw_btn"/>
+            <style name="sw_btn_checked" selector="checked"/>
+            <lv_obj x="56" y="22"><style name="led_bar_off"/></lv_obj>
+            <lv_label x="0" y="128" width="152" text="Underwater\nLights" style_text_align="center" style_text_color="#col_muted"/>
+        </lv_button>
+        <lv_button name="sw_5" x="685" y="88" width="152" height="204" checkable="true" checked="true">
+            <style name="sw_btn"/>
+            <style name="sw_btn_checked" selector="checked"/>
+            <lv_obj x="56" y="22"><style name="led_bar_on"/></lv_obj>
+            <lv_label x="0" y="128" width="152" text="Bilge\nPump 1" style_text_align="center" style_text_color="#col_text"/>
+        </lv_button>
+        <lv_button name="sw_6" x="851" y="88" width="152" height="204" checkable="true">
+            <style name="sw_btn"/>
+            <style name="sw_btn_checked" selector="checked"/>
+            <lv_obj x="56" y="22"><style name="led_bar_off"/></lv_obj>
+            <lv_label x="0" y="128" width="152" text="Bilge\nPump 2" style_text_align="center" style_text_color="#col_muted"/>
+        </lv_button>
+
+        <!-- Row 2 (y=306) -->
+        <lv_button name="sw_7" x="21" y="306" width="152" height="204" checkable="true">
+            <style name="sw_btn"/>
+            <style name="sw_btn_checked" selector="checked"/>
+            <lv_obj x="56" y="22"><style name="led_bar_off"/></lv_obj>
+            <lv_label x="0" y="136" width="152" text="Livewell" style_text_align="center" style_text_color="#col_muted"/>
+        </lv_button>
+        <lv_button name="sw_8" x="187" y="306" width="152" height="204" checkable="true" checked="true">
+            <style name="sw_btn"/>
+            <style name="sw_btn_checked" selector="checked"/>
+            <lv_obj x="56" y="22"><style name="led_bar_on"/></lv_obj>
+            <lv_label x="0" y="136" width="152" text="Washdown" style_text_align="center" style_text_color="#col_text"/>
+        </lv_button>
+        <lv_button name="sw_9" x="353" y="306" width="152" height="204" checkable="true">
+            <style name="sw_btn"/>
+            <style name="sw_btn_checked" selector="checked"/>
+            <lv_obj x="56" y="22"><style name="led_bar_off"/></lv_obj>
+            <lv_label x="0" y="128" width="152" text="Cabin\nLights" style_text_align="center" style_text_color="#col_muted"/>
+        </lv_button>
+        <lv_button name="sw_10" x="519" y="306" width="152" height="204" checkable="true" checked="true">
+            <style name="sw_btn"/>
+            <style name="sw_btn_checked" selector="checked"/>
+            <lv_obj x="56" y="22"><style name="led_bar_on"/></lv_obj>
+            <lv_label x="0" y="136" width="152" text="Electronics" style_text_align="center" style_text_color="#col_text"/>
+        </lv_button>
+        <lv_button name="sw_11" x="685" y="306" width="152" height="204" checkable="true">
+            <style name="sw_btn"/>
+            <style name="sw_btn_checked" selector="checked"/>
+            <lv_obj x="56" y="22"><style name="led_bar_off"/></lv_obj>
+            <lv_label x="0" y="128" width="152" text="Courtesy\nLights" style_text_align="center" style_text_color="#col_muted"/>
+        </lv_button>
+        <lv_button name="sw_12" x="851" y="306" width="152" height="204" checkable="true">
+            <style name="sw_btn"/>
+            <style name="sw_btn_checked" selector="checked"/>
+            <lv_obj x="56" y="22"><style name="led_bar_off"/></lv_obj>
+            <lv_label x="0" y="128" width="152" text="Spare\nChannel" style_text_align="center" style_text_color="#col_muted"/>
+        </lv_button>
+
+        <!-- Bottom Navigation Bar -->
+        <lv_obj x="20" y="540" width="984" height="1"
+                style_bg_color="#col_line" style_border_width="0"/>
+        <lv_button x="20" y="550" width="130" height="38">
+            <style name="nav_btn_idle"/>
+            <lv_label align="center" text="GAUGES" style_text_color="#col_muted"/>
+            <screen_load_event screen="gauges" trigger="clicked" anim_type="fade_in" duration="150"/>
+        </lv_button>
+        <lv_button x="162" y="550" width="130" height="38">
+            <style name="nav_btn_active"/>
+            <lv_label align="center" text="SWITCHES" style_text_color="#col_text"/>
+        </lv_button>
+        <lv_label x="784" y="560" width="220" text="VESSEL STATUS  NORMAL"
+                  style_text_align="right" style_text_color="#col_green"/>
+    </view>
+</screen>
