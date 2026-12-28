@@ -1,5 +1,5 @@
 <screen>
-    <view style_bg_color="0x071522" style_pad_all="0">
+    <view width="1024" height="600" style_bg_color="0x071522" style_pad_all="0">
         <!-- Top Status Bar -->
         <lv_obj x="20" y="12" width="984" height="48"
                 style_bg_opa="0" style_border_width="0" style_pad_all="0">
