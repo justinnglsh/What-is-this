@@ -1,21 +1,126 @@
 <screen>
     <view style_bg_color="0x071522" style_pad_all="0">
+        <!-- Top Status Bar -->
         <lv_obj x="20" y="12" width="984" height="48"
                 style_bg_opa="0" style_border_width="0" style_pad_all="0">
             <lv_label x="0" y="14" text="SEAWORTHY  |  SYSTEMS GROUP" style_text_color="0xedf5f9"/>
-            <lv_label x="828" y="14" text="13.8 V" style_text_color="0x4bd6a0"/>
+            <lv_label x="668" y="14" text="• SYSTEM ONLINE" style_text_color="0x4bd6a0"/>
+            <lv_label x="828" y="14" width="64" text="09:41"
+                      style_text_align="right" style_text_color="0xedf5f9"/>
+            <lv_obj x="904" y="6" width="80" height="32"
+                    style_bg_opa="0" style_border_width="1"
+                    style_border_color="0x1b3a4e" style_radius="6" style_pad_all="0">
+                <lv_label align="center" text="13.8 V" style_text_color="0x4bd6a0"/>
+            </lv_obj>
+            <lv_obj x="0" y="47" width="984" height="1"
+                    style_bg_color="0x1b3a4e" style_border_width="0"/>
         </lv_obj>
 
+        <!-- Port Engine Panel -->
         <lv_obj x="20" y="74" width="484" height="326"
                 style_bg_color="0x0c2030" style_border_color="0x1b3a4e"
                 style_border_width="1" style_radius="12" style_pad_all="0">
             <lv_label x="20" y="14" text="PORT ENGINE" style_text_color="0x35b8e8"/>
+            <lv_label x="20" y="34" text="Yamaha 225" style_text_color="0xedf5f9"/>
+            <lv_obj x="378" y="18" width="86" height="24"
+                    style_bg_opa="0" style_border_width="1"
+                    style_border_color="0x28634f" style_radius="12" style_pad_all="0">
+                <lv_label align="center" text="RUNNING" style_text_color="0x4bd6a0"/>
+            </lv_obj>
             <lv_arc x="137" y="58" width="210" height="210"
                     min_value="0" max_value="6000" value="2850"
                     bg_start_angle="180" bg_end_angle="360"
                     style_arc_color="0x203e50" style_arc_width="14"/>
-            <lv_label x="172" y="138" width="140" text="2,850 RPM"
+            <lv_label x="172" y="138" width="140" text="2,850"
+                      style_text_align="center" style_text_color="0xedf5f9"/>
+            <lv_label x="172" y="168" width="140" text="RPM"
+                      style_text_align="center" style_text_color="0x8298a8"/>
+            <lv_obj x="20" y="256" width="444" height="1"
+                    style_bg_color="0x1b3a4e" style_border_width="0"/>
+            <lv_label x="20" y="268" width="140" text="COOLANT\n148°F"
+                      style_text_align="center" style_text_color="0xedf5f9"/>
+            <lv_label x="172" y="268" width="140" text="OIL PRESSURE\n52 PSI"
+                      style_text_align="center" style_text_color="0xedf5f9"/>
+            <lv_label x="324" y="268" width="140" text="TRIM\n4.2°"
                       style_text_align="center" style_text_color="0xedf5f9"/>
         </lv_obj>
+
+        <!-- Starboard Engine Panel -->
+        <lv_obj x="520" y="74" width="484" height="326"
+                style_bg_color="0x0c2030" style_border_color="0x1b3a4e"
+                style_border_width="1" style_radius="12" style_pad_all="0">
+            <lv_label x="20" y="14" text="STARBOARD ENGINE" style_text_color="0x35b8e8"/>
+            <lv_label x="20" y="34" text="Yamaha 225" style_text_color="0xedf5f9"/>
+            <lv_obj x="378" y="18" width="86" height="24"
+                    style_bg_opa="0" style_border_width="1"
+                    style_border_color="0x28634f" style_radius="12" style_pad_all="0">
+                <lv_label align="center" text="RUNNING" style_text_color="0x4bd6a0"/>
+            </lv_obj>
+            <lv_arc x="137" y="58" width="210" height="210"
+                    min_value="0" max_value="6000" value="2920"
+                    bg_start_angle="180" bg_end_angle="360"
+                    style_arc_color="0x203e50" style_arc_width="14"/>
+            <lv_label x="172" y="138" width="140" text="2,920"
+                      style_text_align="center" style_text_color="0xedf5f9"/>
+            <lv_label x="172" y="168" width="140" text="RPM"
+                      style_text_align="center" style_text_color="0x8298a8"/>
+            <lv_obj x="20" y="256" width="444" height="1"
+                    style_bg_color="0x1b3a4e" style_border_width="0"/>
+            <lv_label x="20" y="268" width="140" text="COOLANT\n151°F"
+                      style_text_align="center" style_text_color="0xedf5f9"/>
+            <lv_label x="172" y="268" width="140" text="OIL PRESSURE\n50 PSI"
+                      style_text_align="center" style_text_color="0xedf5f9"/>
+            <lv_label x="324" y="268" width="140" text="TRIM\n4.0°"
+                      style_text_align="center" style_text_color="0xedf5f9"/>
+        </lv_obj>
+
+        <!-- 4 Vessel Metric Cards -->
+        <lv_obj x="20" y="414" width="234" height="112"
+                style_bg_color="0x0a1d2b" style_border_color="0x1b3a4e"
+                style_border_width="1" style_radius="10" style_pad_all="0">
+            <lv_label x="16" y="14" text="SPEED" style_text_color="0x8298a8"/>
+            <lv_label x="16" y="44" text="28.4 kn" style_text_color="0xedf5f9"/>
+            <lv_label x="16" y="80" text="GPS SPEED" style_text_color="0x8298a8"/>
+        </lv_obj>
+        <lv_obj x="270" y="414" width="234" height="112"
+                style_bg_color="0x0a1d2b" style_border_color="0x1b3a4e"
+                style_border_width="1" style_radius="10" style_pad_all="0">
+            <lv_label x="16" y="14" text="DEPTH" style_text_color="0x8298a8"/>
+            <lv_label x="16" y="44" text="42.6 ft" style_text_color="0xedf5f9"/>
+            <lv_label x="16" y="80" text="BELOW TRANSDUCER" style_text_color="0x8298a8"/>
+        </lv_obj>
+        <lv_obj x="520" y="414" width="234" height="112"
+                style_bg_color="0x0a1d2b" style_border_color="0x1b3a4e"
+                style_border_width="1" style_radius="10" style_pad_all="0">
+            <lv_label x="16" y="14" text="HEADING" style_text_color="0x8298a8"/>
+            <lv_label x="16" y="44" text="247°" style_text_color="0xedf5f9"/>
+            <lv_label x="16" y="80" text="MAGNETIC" style_text_color="0x8298a8"/>
+        </lv_obj>
+        <lv_obj x="770" y="414" width="234" height="112"
+                style_bg_color="0x0a1d2b" style_border_color="0x1b3a4e"
+                style_border_width="1" style_radius="10" style_pad_all="0">
+            <lv_label x="16" y="14" text="FUEL" style_text_color="0x8298a8"/>
+            <lv_label x="16" y="44" text="68%" style_text_color="0xedf5f9"/>
+            <lv_bar x="16" y="84" width="202" height="6"
+                    min_value="0" max_value="100" value="68"
+                    style_bg_color="0x1b3a4e"/>
+        </lv_obj>
+
+        <!-- Bottom Navigation Bar -->
+        <lv_obj x="20" y="540" width="984" height="1"
+                style_bg_color="0x1b3a4e" style_border_width="0"/>
+        <lv_button x="20" y="550" width="130" height="38"
+                   style_bg_color="0x0c2030" style_border_color="0x35b8e8"
+                   style_border_width="1" style_radius="8"
+                   style_pad_all="0" style_shadow_width="0">
+            <lv_label align="center" text="GAUGES" style_text_color="0xedf5f9"/>
+        </lv_button>
+        <lv_button x="162" y="550" width="130" height="38"
+                   style_bg_opa="0" style_border_width="0"
+                   style_radius="8" style_pad_all="0" style_shadow_width="0">
+            <lv_label align="center" text="SWITCHES" style_text_color="0x8298a8"/>
+        </lv_button>
+        <lv_label x="784" y="560" width="220" text="VESSEL STATUS  NORMAL"
+                  style_text_align="right" style_text_color="0x4bd6a0"/>
     </view>
 </screen>
